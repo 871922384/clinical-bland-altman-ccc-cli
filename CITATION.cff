@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clinical-bland-altman: Bland-Altman agreement, Lin's concordance correlation and Passing-Bablok regression"
+abstract: >-
+  A pure-Python toolkit for method-comparison statistics: Bland-Altman limits of
+  agreement with exact t-based confidence intervals, Lin's concordance
+  correlation coefficient, Passing-Bablok and Deming regression, self-contained
+  SVG plotting, and JSON/CSV/Markdown reporting. Results are verified against
+  R 4.6.1.
+type: software
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/871922384/clinical-bland-altman-ccc-cli"
+url: "https://github.com/871922384/clinical-bland-altman-ccc-cli"
+keywords:
+  - bland-altman
+  - concordance correlation
+  - passing-bablok
+  - deming regression
+  - method comparison
+  - biostatistics
+authors:
+  - name: "clinical-bland-altman contributors"
+references:
+  - type: article
+    title: "Statistical methods for assessing agreement between two methods of clinical measurement"
+    authors:
+      - family-names: Bland
+        given-names: J. Martin
+      - family-names: Altman
+        given-names: Douglas G.
+    journal: The Lancet
+    volume: 327
+    issue: 8476
+    start: 307
+    end: 310
+    year: 1986
+  - type: article
+    title: "Measuring agreement in method comparison studies"
+    authors:
+      - family-names: Bland
+        given-names: J. Martin
+      - family-names: Altman
+        given-names: Douglas G.
+    journal: Statistical Methods in Medical Research
+    volume: 8
+    issue: 2
+    start: 135
+    end: 160
+    year: 1999
+  - type: article
+    title: "A concordance correlation coefficient to evaluate reproducibility"
+    authors:
+      - family-names: Lin
+        given-names: Lawrence I-Kuei
+    journal: Biometrics
+    volume: 45
+    issue: 1
+    start: 255
+    end: 268
+    year: 1989
+  - type: article
+    title: "A new biometrical procedure for testing the equality of measurements from two different analytical methods"
+    authors:
+      - family-names: Passing
+        given-names: H.
+      - family-names: Bablok
+        given-names: W.
+    journal: Journal of Clinical Chemistry and Clinical Biochemistry
+    volume: 21
+    issue: 11
+    start: 709
+    end: 720
+    year: 1983
