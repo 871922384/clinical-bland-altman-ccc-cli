@@ -24,17 +24,20 @@ are deterministic and verified against R 4.6.1.
 
 ## Installation
 
-```bash
-pip install clinical-bland-altman
-```
-
-From a checkout:
+Wheels and source distributions are attached to each
+[GitHub release](https://github.com/871922384/clinical-bland-altman-ccc-cli/releases).
+Install the wheel directly, or install from a checkout:
 
 ```bash
+# from a checkout
+pip install .
+
+# development install with the test tooling
 pip install -e ".[dev]"
 ```
 
-Requires Python 3.10+ and NumPy 1.22+.
+PyPI publication is planned for a future release. Requires Python 3.10+ and
+NumPy 1.22+.
 
 ## Quick start
 
